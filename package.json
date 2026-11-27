@@ -1,0 +1,34 @@
+{
+  "name": "rtc-ai-bench",
+  "version": "0.1.0",
+  "description": "Measure what an AI model costs a live video call — and what the call costs the model — on the machines people actually have.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Jonathan Gaius Kambire",
+  "repository": { "type": "git", "url": "git+https://github.com/JonGaius/rtc-ai-bench.git" },
+  "keywords": ["webrtc", "benchmark", "electron", "onnx", "inference", "latency", "low-resource", "telemedicine"],
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "electron": "~37.10.3",
+    "sass": "^1.108.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-electron": "^1.2.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["electron", "esbuild", "onnxruntime-node"]
+  }
+}
