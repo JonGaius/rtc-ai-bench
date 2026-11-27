@@ -97,6 +97,8 @@ export default function App() {
     } else if (!on && call.current) {
       call.current.stop()
       call.current = null
+      if (local.current) local.current.srcObject = null
+      if (remote.current) remote.current.srcObject = null
     }
   }
 

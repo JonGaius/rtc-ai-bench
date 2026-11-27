@@ -12,6 +12,8 @@
 
 It exists because real-time AI features (live captions, speech translation, transcription) are usually benchmarked on their own, on fast hardware. In a teleconsultation on a modest laptop, the model and the video encoder fight for the same CPU. This tool makes that fight measurable.
 
+![rtc-ai-bench running the "call + model" phase: sent and received video, live CPU per process, encoder state and inference time](docs/bench-running.png)
+
 ## First result (one run, Intel i5-6267U, 2 cores / 4 threads, macOS 12)
 
 Synthetic workload (192×192 matmul × 4, one run per second), 360p @ 24 fps call, 10 s per phase:
